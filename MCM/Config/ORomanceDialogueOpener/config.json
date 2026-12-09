@@ -1,0 +1,79 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Exit-9B/MCM-Helper/main/docs/config.schema.json",
+  "modName": "ORomanceDialogueOpener",
+  "displayName": "ORomance+ in Dialogue",
+  "minMcmVersion": 13,
+  "cursorFillMode": "topToBottom",
+  "content": [
+    {
+      "text": "Dialogue Mode",
+      "type": "header"
+    },
+    {
+      "text": "Use Native Dialogue Tree",
+      "type": "toggle",
+      "help": "When enabled, 'Something else... (Romance)' opens a native Skyrim dialogue tree with all ORomance Plus options. When disabled, it opens the original ORomance Plus widget UI.",
+      "groupControl": 1,
+      "valueOptions": {
+        "sourceType": "GlobalValue",
+        "sourceForm": "ORomanceDialogueOpener.esp|810",
+        "defaultValue": 1
+      }
+    },
+    {
+      "text": "Show Psychic Perk Chances",
+      "type": "toggle",
+      "help": "When enabled and you meet the ORomance Psychic Perk requirements (Speech >= 50 or partner), dialogue choices display (No chance), (Some chance), or (High chance).",
+      "groupCondition": 1,
+      "groupBehavior": "disable",
+      "valueOptions": {
+        "sourceType": "GlobalValue",
+        "sourceForm": "ORomanceDialogueOpener.esp|811",
+        "defaultValue": 1
+      }
+    },
+    {
+      "text": "Play NPC Voice Reactions",
+      "type": "toggle",
+      "help": "When enabled, NPCs play ORomance Plus voice reactions (greetings, refusals, acceptance, thanks, apology responses) during dialogue tree actions.",
+      "groupCondition": 1,
+      "groupBehavior": "disable",
+      "valueOptions": {
+        "sourceType": "GlobalValue",
+        "sourceForm": "ORomanceDialogueOpener.esp|812",
+        "defaultValue": 1
+      }
+    },
+    {
+      "type": "empty"
+    },
+    {
+      "text": "NPC Requirements",
+      "type": "header"
+    },
+    {
+      "text": "Minimum Relationship Rank",
+      "type": "enum",
+      "help": "Minimum Skyrim relationship rank required for 'Something else... (Romance)' to appear in conversation (applies to both Native Dialogue Tree and Classic UI modes). Default: Confidant (2+).",
+      "valueOptions": {
+        "options": [
+          "Any (No Minimum)",
+          "Friend (1+)",
+          "Confidant (2+)",
+          "Ally (3+)",
+          "Lover (4)"
+        ],
+        "shortNames": [
+          "Any",
+          "Friend (1+)",
+          "Confidant (2+)",
+          "Ally (3+)",
+          "Lover (4)"
+        ],
+        "sourceType": "GlobalValue",
+        "sourceForm": "ORomanceDialogueOpener.esp|813",
+        "defaultValue": 2
+      }
+    }
+  ]
+}
